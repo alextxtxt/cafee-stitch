@@ -1,0 +1,6 @@
+{
+  "name": "Coffee Management System",
+  "description": "Un sistema de gestión premium para cafeterías y tostadores de café, que incluye panel de control, CRM de baristas y clientes, control de inventario, gestor de publicidad y perfil del barista manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800;900&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-on-background: #1b1d0e;
+  --color-outline: #817471;
+  --color-inverse-surface: #303221;
+  --color-secondary-fixed: #ffdcbe;
+  --color-on-primary-fixed-variant: #56423c;
+  --color-error: #ba1a1a;
+  --color-background: #fbfbe2;
+  --color-on-error-container: #93000a;
+  --color-secondary-container: #fdd6b3;
+  --color-tertiary-container: #423c2e;
+  --color-on-tertiary-fixed-variant: #4c4638;
+  --color-surface-container-low: #f5f5dc;
+  --color-on-secondary-fixed-variant: #5c4128;
+  --color-primary: #33231d;
+  --color-surface-dim: #dbdcc3;
+  --color-primary-container: #4b3832;
+  --color-tertiary-fixed-dim: #cfc5b3;
+  --color-outline-variant: #d3c3bf;
+  --color-surface-container: #efefd7;
+  --color-tertiary: #2b261a;
+  --color-surface: #fbfbe2;
+  --color-surface-bright: #fbfbe2;
+  --color-surface-container-highest: #e4e4cc;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-primary-fixed: #271813;
+  --color-on-secondary-fixed: #2b1703;
+  --color-on-primary: #ffffff;
+  --color-on-tertiary-fixed: #201b0f;
+  --color-on-tertiary-container: #afa694;
+  --color-inverse-primary: #ddc0b8;
+  --color-secondary-fixed-dim: #e5c09e;
+  --color-surface-container-high: #eaead1;
+  --color-inverse-on-surface: #f2f2d9;
+  --color-secondary: #76593d;
+  --color-on-primary-container: #bca199;
+  --color-on-secondary: #ffffff;
+  --color-on-surface: #1b1d0e;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-variant: #e4e4cc;
+  --color-primary-fixed-dim: #ddc0b8;
+  --color-on-secondary-container: #785b3f;
+  --color-primary-fixed: #fadcd3;
+  --color-tertiary-fixed: #ece1ce;
+  --color-on-tertiary: #ffffff;
+  --color-surface-tint: #6f5a53;
+  --color-on-surface-variant: #4f4441;
+
+  --font-sans: 'Inter', sans-serif;
+  --font-headline: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: #fbfbe2;
+  color: #1b1d0e;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.card-shadow {
+  box-shadow: 0px 4px 20px rgba(75, 56, 50, 0.06);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #817471;
+  border-radius: 10px;
+}
